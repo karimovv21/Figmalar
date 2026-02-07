@@ -1,0 +1,38 @@
+<svg width="1080" height="366" viewBox="0 0 1080 366" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="mask0_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="372" y="0" width="336" height="366">
+<rect x="372" width="336" height="366" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask0_15901_11984)">
+<rect x="368" y="-154" width="346" height="520" fill="#D9E4E2"/>
+</g>
+<mask id="mask1_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="744" y="201" width="151" height="165">
+<rect x="744" y="201" width="151" height="165" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask1_15901_11984)">
+<rect x="639" y="165" width="318" height="212" fill="#D9E4E2"/>
+</g>
+<mask id="mask2_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="929" y="0" width="151" height="165">
+<rect x="929" width="151" height="165" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask2_15901_11984)">
+<rect x="926" y="-66" width="154" height="231" fill="#D9E4E2"/>
+</g>
+<mask id="mask3_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="929" y="201" width="151" height="165">
+<rect x="929" y="201" width="151" height="165" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask3_15901_11984)">
+<rect x="927" y="407" width="261" height="174" transform="rotate(-90 927 407)" fill="#D9E4E2"/>
+</g>
+<mask id="mask4_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="336" height="366">
+<rect width="336" height="366" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask4_15901_11984)">
+<rect x="-14" y="-137" width="373.333" height="560" fill="#D9E4E2"/>
+</g>
+<mask id="mask5_15901_11984" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="744" y="0" width="151" height="165">
+<rect x="744" width="151" height="165" rx="20" fill="#C4C4C4"/>
+</mask>
+<g mask="url(#mask5_15901_11984)">
+<rect x="744" y="-67" width="157" height="236" fill="#D9E4E2"/>
+</g>
+</svg>
