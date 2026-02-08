@@ -1,0 +1,10 @@
+h1{
+    margin-top: 300px;
+    text-align: center;
+    font-size: 100px;
+    background: linear-gradient(to right, red, blue, yellow, green, silver);
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: alternate;
+}
+

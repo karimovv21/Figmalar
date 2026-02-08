@@ -1,0 +1,104 @@
+.box {
+  width: 200px;
+  height: 200px;
+  /* background-color: lime; */
+  border-radius: 50%;
+  border: 10px solid;
+  border-color: red green blue gold;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 200px;
+
+  animation-name: spinner;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes spinner {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.box-2:hover {
+  width: 200px;
+  height: 200px;
+  /* background-color: lime; */
+  border-radius: 30%;
+  border: 10px solid;
+  border-color: red green blue gold;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 200px;
+
+  animation-name: spinner-2;
+  animation-duration: 0.1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes spinner-2 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: blue;
+  color: red;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 span{
+    animation-name: jump;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+    top: 50px;
+}
+
+@keyframes jump{
+    0% {
+        top: 50px;
+    }
+    50% {
+        top: 0px;
+    }
+}
+
+h1 :first-child{
+    animation-delay: 0.1s;
+}
+h1 :nth-child(2){
+    animation-delay: 0.2s;
+}
+h1 :nth-child(3){
+    animation-delay: 0.3s;
+}
+h1 :nth-child(4){
+    animation-delay: 0.4s;
+}
+h1 :nth-child(5){
+    animation-delay: 0.5s;
+}
+h1 :nth-child(6){
+    animation-delay: 0.6s;
+}
+h1 :nth-child(7){
+    animation-delay: 0.7s;
+}

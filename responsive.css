@@ -1,0 +1,48 @@
+body{
+    width: 100%;
+    width: 100%;
+    background: #3f5efb;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 0%, rgba(70, 252, 207, 1) 100%);
+}
+
+.box{
+    width: 500px;
+    height: 500px;
+    background-color: limegreen;
+    display: grid;
+    place-items: center;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 1024px) {
+    body {
+        background: #22c1c3;
+        background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    }
+
+    .box{
+    width: 500px;
+    height: 500px;
+    font-weight: bold;
+    background-color: blue;
+    border-radius: 50%;
+    color: white;
+    }
+}
+
+@media (max-width:768px) {
+    body{
+        background: #020024;
+        background: linear-gradient(0deg, rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+    }
+
+    .box{
+        width: 400px;
+        height: 400px;
+        color: white;
+        background: red;
+        border-radius: 50%;
+    }
+}

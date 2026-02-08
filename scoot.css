@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Spece Mono", monospace;
+}
+
+nav {
+  padding: 22px 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+a {
+  text-decoration: none;
+  color: rgba(147, 156, 170, 1);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+
+button {
+  padding: 14px 33px;
+  background: none;
+  border: none;
+  background: rgba(252, 183, 43, 1);
+  color: rgba(255, 255, 255, 1);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+header {
+  height: 650px;
+  background-image: url("./images/Bitmap.svg");
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  padding: 0 4rem;
+  gap: 50px;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 56px;
+}
+
+header p {
+  font-family: Lexend Deca;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -1.07px;
+}
+
+.card p {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  color: rgba(147, 156, 170, 1);
+}
+
+.cards {
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 4rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: start;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4rem;
+  margin-top: 150px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: start;
+}
+
+h3 {
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 48px;
+  letter-spacing: -2.14px;
+  color: rgba(73, 85, 103, 1);
+
+}
+
+p{
+  color: rgba(147, 156, 170, 1);
+}
+
+.img{
+  width: 100%;
+  margin-top: 330px;
+}

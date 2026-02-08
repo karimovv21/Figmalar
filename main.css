@@ -1,0 +1,76 @@
+.box{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(blue 50%, yellow 50%);
+    border-radius: 20px;
+}
+.box-2{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(green 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
+    border-radius: 20px;
+    margin: 20px;
+}
+.box-3{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(white 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
+    border-radius: 20px;
+    margin: 30px;
+}
+.box-4{
+    width: 200px;
+    height: 200px;
+    background-color: chocolate;
+    text-align: center;
+    line-height: 200px;
+    font-size: 50px;
+    border-radius: 30px;
+}
+.box-5{
+        width: 200px;
+    height: 200px;
+    background-color: blue;
+    text-align: center;
+    line-height: 200px;
+    font-size: 50px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: blue;
+    border-radius: 30px;
+}
+.box-6{ width: 200px;
+    height: 200px;
+    background-color: green;
+    text-align: center;
+    line-height: 200px;
+    font-size: 50px;
+    border-width: 10px;
+    border-style: dotted;
+    border-color:black;
+    border-radius: 30px;
+}
+.box-7{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    text-align: center;
+    line-height: 200px;
+    font-size: 50px;
+    border-width: 10px;
+    border-style: groove;
+    border-color:red;
+    border-radius: 30px;
+}
+.box-8{
+        width: 200px;
+    height: 200px;
+    background-color: lime;
+    text-align: center;
+    line-height: 200px;
+    font-size: 50px;
+    border-width: 10px;
+    border-style: double;
+    border-color:gold;
+    border-radius: 30px;
+}

@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 4rem;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.92px;
+  text-transform: uppercase;
+  color: rgba(131, 136, 143, 1);
+}
+
+a:hover {
+  color: black;
+}
+
+header {
+  height: 798px;
+  background-image: url("./images/brother.svg");
+}
+
+.card {
+  width: 1400px;
+  height: 385px;
+  opacity: 1;
+  gap: 10px;
+  border-radius: 30px;
+  padding-top: 76px;
+  padding-right: 82px;
+  padding-bottom: 76px;
+  padding-left: 82px;
+}
+
+.text-1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 600px;
+  
+}
+
+.text-1 h1 {
+  font-family: Roboto;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.text-1 h2 {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.text-2 h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.text-2 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}

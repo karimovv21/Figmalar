@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    font-family: sans-serif;
+    background: radial-gradient(160.55% 160.55% at 48.44% 122.56%, #565656 0%, #898989 63.5%, #A6A6A6 100%);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 45px 50px;
+}
+
+a{
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #fff;
+}
+
+.links{
+    display: flex;
+    gap: 50px;
+}
+
+section{
+    display: flex;
+    align-items: center;
+    padding: 45px 50px;
+    justify-content: space-between;
+    color: white;
+}
+
+h2{
+    font-weight: 600;
+    font-style: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+span{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #f87b21;
+}
+
+del{
+    color: #ffffff8f;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+button{
+    width: 165px;
+    height: 46px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #F87B21;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+}
+
+p{
+    font-weight: 400;
+    font-size: 16px; 
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+
+.nike{
+    position: absolute;
+    left: 400px;
+}

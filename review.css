@@ -1,0 +1,65 @@
+body{
+    background-color: gold;
+}
+
+h1{
+    text-align: center;
+    color: red;
+    margin: 30px;
+}
+
+h2{
+    text-align: center;
+}
+
+.img-1{
+    height: 600px;
+    width: 900px;
+}
+
+
+
+img{
+    height: 300px;
+    width: 300px;
+}
+
+.BOX-1{
+    width: 300px;
+    height: 300px;
+    background: linear-gradient(green 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
+    border-radius: 20px;
+    margin: 20px;
+    
+}
+
+.BOX-2{
+    width: 300px;
+    height: 300px;
+    background:linear-gradient(white 33.3%, blue 33.3% 66.6%, red 66.6% 100%);
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.BOX-3{
+    width: 300px;
+    height: 300px;
+    background: linear-gradient(blue 50%, yellow 50%);
+    border-radius: 20px;
+}
+
+.flags{
+    display: flex;
+    margin: 10px;
+}
+
+.big-latter::first-letter {
+    font-size: 50px;
+    color: blue;
+    font-weight: bold;
+}
+
+p::first-line {
+    color: green;
+    font-size: 50px;
+}

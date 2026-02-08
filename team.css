@@ -1,0 +1,252 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 4rem;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0.92px;
+  text-transform: uppercase;
+  color: rgba(131, 136, 143, 1);
+}
+
+a:hover {
+  color: black;
+}
+
+header img {
+  width: 100%;
+}
+
+header h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -220px;
+}
+.text {
+  width: 852px;
+  height: 184px;
+  opacity: 1;
+  gap: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 300px;
+  margin-top: 200px;
+}
+
+.text h1 {
+  font-family: Yellowtail;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(126, 182, 147, 1);
+}
+
+.text h2 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.text p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(82, 92, 96, 1);
+}
+
+.cards {
+  width: 449px;
+  height: 615px;
+  opacity: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  padding: 42px 2rem;
+  gap: 30px;
+  color: rgba(249, 248, 248, 1);
+}
+
+.card h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 25px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.card h2 {
+  font-family: Yellowtail;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(126, 182, 147, 1);
+}
+
+.text-2{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.img{
+  margin-right: 15px;
+}
+
+.section-2 {
+  width: 1400px;
+  height: 323px;
+  background-image: url("./images/limon.svg");
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  margin-left: 40px;
+  margin-top: 700px;
+}
+
+.section-2 h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 1);
+  margin-left: 70px;
+}
+
+.Button{
+  margin-left: 350px;
+}
+
+.card-start {
+  width: 285px;
+  height: 307px;
+  top: 2946px;
+  left: 311px;
+  gap: 32px;
+  opacity: 1;
+  margin: 150px;
+}
+
+.card-start h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-left: 136px;
+  color: rgba(39, 76, 91, 1);
+}
+
+.card-start p {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: rgba(82, 92, 96, 1);
+}
+
+.card-center {
+  width: 543px;
+  height: 245px;
+  top: 3400px;
+  left: 688px;
+  gap: 23px;
+  opacity: 1;
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: -450px;
+  margin-left: 450px;
+}
+
+.card-center p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(82, 92, 96, 1);
+}
+
+.card-end {
+  width: 285px;
+  height: 304px;
+  top: 3400px;
+  left: 1323px;
+  gap: 24px;
+  opacity: 1;
+  margin-left: 999px;
+  margin-top: -250px;
+}
+
+.card-end h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.card-end p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 273%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}

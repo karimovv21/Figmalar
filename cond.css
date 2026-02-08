@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+  background: rgba(255, 255, 255, 1);
+}
+
+nav {
+  margin: 50px 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+a {
+  text-decoration: none;
+  justify-content: space-between;
+  color: rgba(94, 93, 118, 1);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  position: relative;
+  left: 200px;
+}
+
+.view {
+  color: rgba(115, 104, 254, 1);
+}
+
+.links {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+button {
+  font-family: Space Mono;
+  width: 180px;
+  height: 53px;
+  opacity: 1;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  text-align: center;
+  background: rgba(115, 104, 254, 1);
+  border: none;
+  color: rgba(255, 255, 255, 1);
+}
+
+.p-1 {
+  position: relative;
+  left: 120px;
+  top: 120px;
+}
+
+.p-2 {
+  position: relative;
+  left: 350px;
+  top: 100px;
+}
+
+.p-3 {
+  position: relative;
+  left: 820px;
+  top: -280px;
+}
+
+.p-4 {
+  position: relative;
+  left: 10px;
+  top: -70px;
+  color: black;
+}
+
+.img-1{
+  width: 100%;
+  position: relative;
+  top: 500px;
+}
+
+.img-2{
+  position: relative;
+  left: 110px;
+}
+
+.img-3{
+  position: relative;
+  left: 140px;
+  top: -300px;
+}
+
+.img-4{
+  position: relative;
+  left: -1050px;
+  top: -150px;
+  border: 1px solid rgba(255, 255, 255, 1)
+}

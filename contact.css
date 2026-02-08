@@ -1,0 +1,384 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 4rem;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+}
+
+a {
+  text-decoration: none;
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+header img {
+  width: 100%;
+}
+
+header h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -230px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 350px;
+  gap: 75px;
+}
+
+.section-text h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 70%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.section-text p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}
+
+.container img {
+  width: 450px;
+  height: 468px;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 352px;
+  height: 113px;
+  opacity: 1;
+  border-radius: 16px;
+  border-width: 1px;
+  gap: 30px;
+  cursor: pointer;
+}
+
+button img {
+  width: 89px;
+  height: 89px;
+  top: 11px;
+  left: 12px;
+  opacity: 1;
+}
+.min-text h6 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 25px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.min-text span {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}
+
+.min-text img {
+  width: 89px;
+  height: 89px;
+}
+
+.icons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.icons img {
+  width: 60px;
+  height: 60px;
+}
+
+.images img {
+  width: 1250px;
+  height: 758px;
+  margin-left: 150px;
+  margin-top: 100px;
+}
+
+.section-1 {
+  width: 1250px;
+  height: 758px;
+  background-image: url("./images/barg-3.svg");
+  margin-left: 150px;
+  margin-top: 200px;
+  border-radius: 20px;
+}
+
+.section-text-2 {
+  width: 514px;
+  height: 514px;
+  gap: 10px;
+  border-radius: 30px;
+  padding: 46px 4rem;
+  background-color: rgba(255, 255, 255, 1);
+  margin-left: 600px;
+  position: relative;
+  top: 150px;
+}
+
+.section-text-2 h2 {
+  font-family: Yellowtail;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(126, 182, 147, 1);
+}
+
+.section-text-2 h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.section-text-2 p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}
+
+.mini-text {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-right: 180px;
+}
+
+.mini-text img {
+  margin-top: -30px;
+}
+
+input {
+  width: 569px;
+  height: 80px;
+  border-radius: 16px;
+  border-width: 1px;
+  padding: 28px 2rem;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  margin-top: 100px;
+  gap: 50px;
+}
+
+.div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 46px;
+  margin-left: 50px;
+}
+
+.clas input {
+  width: 1240px;
+  height: 247px;
+  border-radius: 16px;
+  border-width: 1px;
+  padding: 28px 2rem;
+}
+
+.clas {
+  margin-left: 150px;
+}
+
+.section-4 button {
+  width: 220px;
+  height: 80px;
+  gap: 10px;
+  opacity: 1;
+  border-radius: 16px;
+  padding-top: 28px;
+  padding-right: 47px;
+  padding-bottom: 29px;
+  padding-left: 47px;
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background-color:  rgba(39, 76, 91, 1);
+  color: white;
+  margin-top: 60px;
+  margin-left: 150px;
+}
+
+.section-2 {
+  width: 1400px;
+  height: 323px;
+  background-image: url("./images/limon.svg");
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  margin-left: 40px;
+  margin-top: 200px;
+}
+
+.section-2 h1 {
+  font-family: Roboto;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 50px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(255, 255, 255, 1);
+  margin-left: 70px;
+}
+
+.Button{
+  margin-left: 350px;
+}
+
+.card-start {
+  width: 285px;
+  height: 307px;
+  top: 2946px;
+  left: 311px;
+  gap: 32px;
+  opacity: 1;
+  margin: 150px;
+}
+
+.card-start h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-left: 136px;
+  color: rgba(39, 76, 91, 1);
+}
+
+.card-start p {
+  font-family: Open Sans;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: rgba(82, 92, 96, 1);
+}
+
+.card-center {
+  width: 543px;
+  height: 245px;
+  top: 3400px;
+  left: 688px;
+  gap: 23px;
+  opacity: 1;
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: -450px;
+  margin-left: 450px;
+}
+
+.card-center p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 165%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(82, 92, 96, 1);
+}
+
+.card-end {
+  width: 285px;
+  height: 304px;
+  top: 3400px;
+  left: 1323px;
+  gap: 24px;
+  opacity: 1;
+  margin-left: 999px;
+  margin-top: -250px;
+}
+
+.card-end h1 {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: rgba(39, 76, 91, 1);
+}
+
+.card-end p {
+  font-family: Open Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 273%;
+  letter-spacing: 0%;
+  color: rgba(82, 92, 96, 1);
+}

@@ -1,0 +1,26 @@
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 200px;
+    position: relative;
+    animation: wheel 3s linear infinite;
+}
+
+@keyframes wheel {
+    0% {
+        left: 0px;
+        top: 0px;
+    }
+
+    100% {
+        left: 600px;
+        top: 800px;
+        border-radius: 50%;
+        background-color: red;
+        color: white;
+    }
+}
