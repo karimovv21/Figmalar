@@ -1,0 +1,510 @@
+:root {
+  --n: rgba(7, 7, 7, 1);
+  --w: rgba(255, 255, 255, 1);
+  --o: rgba(241, 90, 41, 1);
+  --b: rgba(243, 243, 243, 1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  padding: 32px 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.links a {
+  text-decoration: none;
+  color: var(--n);
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+
+nav button {
+  width: 154px;
+  height: 58px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--n);
+  border: none;
+  color: var(--w);
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+nav button:active {
+  transform: scale(0.97);
+}
+
+header {
+  padding: 100px 6rem;
+}
+
+.head-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.head-1 h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 70px;
+  line-height: 115%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  color: var(--n);
+}
+
+.btns-1 {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-1 {
+  width: 152px;
+  height: 58px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  background-color: var(--o);
+  color: var(--w);
+  border: none;
+}
+.btn-1:active {
+  transform: scale(0.97);
+}
+
+.btn-2 {
+  width: 132px;
+  height: 58px;
+  padding: 20px 24px;
+  border-radius: 12px;
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--n);
+  background-color: var(--w);
+  border: 1px solid rgba(214, 214, 214, 1);
+}
+.btn-2:active {
+  transform: scale(0.97);
+}
+
+.oficce {
+  margin-top: 80px;
+}
+
+.head-2 {
+  margin-top: 200px;
+}
+
+.head-2 h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--n);
+}
+
+.ht-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.one h1 {
+  font-family: THICCCBOI;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 60px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--o);
+}
+
+.one h2 {
+  font-family: THICCCBOI;
+  font-weight: 600;
+  font-style: Semi Bold;
+  font-size: 24px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--n);
+  margin-top: 32px;
+}
+
+.one p {
+  font-family: THICCCBOI;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--n);
+  margin-top: 16px;
+}
+
+.sec-1 {
+  background-color: var(--b);
+  height: 1509px;
+  background-image: url(./images/Union.svg);
+}
+
+.sec-1 h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 50px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--n);
+}
+
+.cards {
+  display: grid;
+  place-items: center;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 50px;
+  gap: 32px;
+}
+
+.card {
+  width: 392px;
+  height: 547px;
+  background-color: var(--w);
+  border-radius: 8px;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.ct {
+  width: 392px;
+  height: 167px;
+  border-bottom-right-radius: 8px;
+  border-bottom-left-radius: 8px;
+  border-right-width: 1px;
+  border-bottom-width: 1px;
+  border-left-width: 1px;
+  padding: 32px 40px;
+  background-color: var(--w);
+}
+
+.tom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tom h2 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: var(--n);
+}
+
+.ct p {
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: var(--n);
+}
+
+.sec-2 {
+  padding: 32px 6rem;
+  margin-top: 100px;
+}
+
+.sec-2 h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--n);
+}
+
+.cards-2 {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+
+.card-2 {
+  width: 392px;
+  height: 473px;
+  border-radius: 12px;
+  border-width: 1px;
+  padding-bottom: 24px;
+  border: 1px solid rgba(214, 214, 214, 1);
+  box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.05);
+}
+.card-2:hover {
+  transform: translateY(-5px);
+}
+
+.ct-2 {
+  padding: 32px 30px;
+}
+
+.ct-2 h2 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  color: var(--n);
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.tag h6 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 125%;
+  letter-spacing: 0px;
+  color: var(--n) я;
+}
+
+.sec-3 {
+  display: grid;
+  place-items: center;
+  margin-top: 100px;
+}
+
+.sec-4 {
+  width: 1240px;
+  height: 354px;
+  border-radius: 24px;
+  background-color: var(--o);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  padding-left: 120px;
+}
+
+.sec-4 h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 53px;
+  letter-spacing: 0px;
+  color: var(--w);
+}
+
+.inp input {
+  width: 479px;
+  height: 86px;
+  border-radius: 16px;
+  box-shadow: 0px 2px 12px 0px rgba(15, 8, 106, 0.04);
+  border: none;
+
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  padding: 32px 28px;
+}
+
+.inp button {
+  position: relative;
+  right: 180px;
+  width: 156px;
+  height: 58px;
+  border-radius: 12px;
+  padding: 20px 32px;
+  border: none;
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--w);
+  background-color: var(--o);
+}
+.inp button:active {
+  transform: scale(0.97);
+}
+
+footer {
+  background-color: var(--n);
+  padding: 100px 6rem;
+  margin-top: 100px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.estate p {
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  color: var(--w);
+  margin-top: 24px;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+.Home h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: var(--w);
+}
+
+.Blog {
+  display: flex;
+  flex-direction: column;
+}
+
+.Blog a {
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-decoration: none;
+  color: var(--w);
+  margin-top: 24px;
+}
+
+.div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 100px;
+}
+
+.us {
+  display: flex;
+  flex-direction: column;
+}
+
+.us h1 {
+  font-family: THICCCBOI;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 22px;
+  letter-spacing: 0%;
+  color: var(--w);
+}
+
+.us a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+  font-family: THICCCBOI;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: var(--w);
+}
+
+.div-2 {
+  margin-top: 40px;
+}
+
+.line svg {
+  margin-left: -70px;
+  margin-top: 50px;
+}
+
+.line h6 {
+  font-family: THICCCBOI;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--w);
+  margin-top: 20px;
+}
+
+.line span{
+    color: var(--o);
+}

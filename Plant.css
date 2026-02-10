@@ -1,0 +1,629 @@
+:root {
+  --d: rgba(26, 26, 26, 1);
+  --g: rgba(6, 111, 20, 1);
+  --w: rgba(255, 255, 255, 1);
+  --k: rgba(74, 74, 74, 1);
+  --b: rgba(0, 27, 4, 1);
+  --c: rgba(240, 235, 230, 1);
+  --y: rgba(223, 255, 227, 1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: sans-serif;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 9rem;
+}
+
+.logo a {
+  text-decoration: none;
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.links a {
+  text-decoration: none;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.btns-1 {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.btns-1 a {
+  text-decoration: none;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.btns-1 button {
+  width: 81;
+  height: 42;
+  border-radius: 4px;
+  padding: 12px 16px;
+  border: none;
+  background-color: var(--g);
+  color: var(--w);
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.btns-1 button:active {
+  transform: scale(0.97);
+}
+
+header {
+  padding: 40px 9rem;
+}
+
+.head-1 {
+  display: flex;
+  align-items: center;
+  gap: 117px;
+  justify-content: space-between;
+}
+
+.ht-1 h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 72px;
+  line-height: 92px;
+  letter-spacing: 0%;
+  color: var(--d);
+  color: var(--d);
+  width: 548px;
+  height: 276px;
+}
+
+.ht-1 p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--k);
+}
+
+.ht-1 button {
+  width: 160px;
+  height: 55px;
+  border-radius: 4px;
+  padding: 16px 32px;
+  color: var(--w);
+  background-color: var(--g);
+  border: none;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  position: relative;
+  bottom: 180px;
+}
+.ht-1 button:active {
+  transform: scale(0.97);
+}
+
+.one h2 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--b);
+}
+
+.one h3 {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+  text-align: center;
+  margin-top: 10px;
+}
+
+.klipartz {
+  position: relative;
+  bottom: 100px;
+  left: 150px;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 112px;
+  position: relative;
+  bottom: 100px;
+}
+
+.media {
+  position: relative;
+  left: 330px;
+  bottom: 230px;
+}
+
+.thron {
+  position: relative;
+  left: 60px;
+  bottom: 600px;
+}
+
+.stem {
+  position: relative;
+  bottom: 550px;
+  right: 50px;
+}
+
+.ht-2 h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.ht-2 a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+  margin-top: 37px;
+  text-decoration: none;
+}
+
+.images-2 {
+  display: flex;
+  gap: 24px;
+}
+
+.head-2 {
+  gap: 117px;
+  display: flex;
+  margin-top: 150px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ht-3 h6 {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--g);
+}
+
+.ht-3 h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  margin-top: 12px;
+  color: var(--d);
+}
+
+.ht-3 p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--d);
+  margin-top: 24px;
+}
+
+.ht-3 h2 {
+  margin-top: 16px;
+  color: var(--k);
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: 0%;
+}
+
+.ht-3 button {
+  width: 155px;
+  height: 55px;
+  border: none;
+  background-color: var(--g);
+  color: var(--w);
+  border-radius: 4px;
+  padding: 16px 32px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-top: 36px;
+}
+.ht-3 button:active {
+  transform: scale(0.97);
+}
+
+section {
+  padding: 40px 9rem;
+  margin-top: 50px;
+}
+
+.sec-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.sct-1 h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--d);
+}
+
+.first {
+  display: flex;
+  gap: 24px;
+}
+
+.first h6 {
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--k);
+  margin-top: 24px;
+}
+
+.cards-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.card {
+  width: 270px;
+  height: 283px;
+  border-radius: 10px;
+  background-color: var(--c);
+}
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.card img {
+  padding: 10px 65px;
+}
+
+.card h2 {
+  font-family: Nunito;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: var(--d);
+  margin-left: 32px;
+  margin-top: 6px;
+}
+
+.card span {
+  margin-top: 10px;
+  margin-left: 32px;
+}
+
+.card h6 {
+  margin-top: 12px;
+  font-family: Nunito;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  line-height: 19px;
+  letter-spacing: 0%;
+  color: var(--d);
+  margin-left: 32px;
+}
+
+.sec-1 button {
+  width: 131px;
+  height: 55px;
+  border: none;
+  background-color: var(--g);
+  color: var(--w);
+  border-radius: 4px;
+  padding: 16px 32px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-top: 36px;
+}
+.sec-1 button:active {
+  transform: scale(0.97);
+}
+
+.sct-2 h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.sct-2 p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--k);
+}
+
+.kard {
+  width: 597px;
+  height: 204px;
+  background-color: var(--g);
+  padding: 20px 2rem;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+.hasanul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.islam {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.islam h1 {
+  font-family: Nunito;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--w);
+}
+
+.islam h2 {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--w);
+  margin-top: 6px;
+}
+
+.kard p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--w);
+  margin-top: 16px;
+}
+
+.gulchi {
+  position: relative;
+  right: 160px;
+  z-index: -10;
+}
+
+.kard-2 {
+  margin-top: 100px;
+  width: 1040px;
+  height: 320px;
+  border-radius: 6px;
+  background-color: var(--y);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ct h1 {
+  font-family: Nunito;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 50px;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.ct p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  margin-top: 12px;
+  color: var(--k);
+}
+
+.ct button {
+  width: 98px;
+  height: 40px;
+  border: none;
+  background-color: var(--g);
+  color: var(--w);
+  border-radius: 4px;
+  padding: 11px 16px;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-top: 36px;
+  position: relative;
+  right: 120px;
+}
+.ct button:active {
+  transform: scale(0.97);
+}
+
+.ct input {
+  width: 451px;
+  height: 56px;
+  border-radius: 4px;
+  padding: 8px 20px;
+  border: none;
+}
+
+.ct {
+  margin-left: 60px;
+}
+
+.kard-2 img {
+  margin-top: -40px;
+}
+
+.sec-2 {
+  display: grid;
+  place-items: center;
+}
+
+.sct-1 p {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--k);
+  margin-top: 12px;
+}
+
+.sec-3 {
+  margin-top: 100px;
+}
+
+.sec-3 img {
+  margin-top: 40px;
+}
+
+footer {
+  padding: 100px 9rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.plant a {
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+  text-decoration: none;
+}
+
+.plant p {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--k);
+}
+
+.webs {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.container {
+  display: flex;
+  gap: 126px;
+}
+
+.child h1 {
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--d);
+}
+
+.child h2 {
+  margin-top: 24px;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--k);
+}
